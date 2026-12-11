@@ -1,0 +1,15 @@
+{
+  "name": "Wondrix \u2014 Tools, Discover & AI",
+  "short_name": "Wondrix",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f4fb",
+  "theme_color": "#7c5cff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

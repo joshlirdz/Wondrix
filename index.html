@@ -6,6 +6,15 @@
 <title>WONDRIX — Curiosity, AI & everyday tools</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="description" content="WONDRIX is a bright, premium space for curiosity, AI assistance and useful everyday tools.">
+<link rel="canonical" href="https://wondrix.online/">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#7c5cff">
+<meta property="og:title" content="WONDRIX — Curiosity, AI & everyday tools">
+<meta property="og:description" content="Ask anything, explore Discover, and use free everyday tools — age, percentage, discount, tip and compound interest calculators, converters and more.">
+<meta property="og:url" content="https://wondrix.online/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Wondrix","url":"https://wondrix.online/"}</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7678367570889179"
      crossorigin="anonymous"></script>
   <!-- Google tag (gtag.js) -->
@@ -356,6 +365,19 @@
         <button type="button" class="footer-link" data-page="terms">Terms of Use</button>
         <button type="button" class="footer-link" data-page="contact">Contact</button>
         <button type="button" class="footer-link" data-page="ads">Advertising Disclosure</button>
+      </nav>
+      <nav aria-label="Free tools" class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm">
+        <a class="footer-link" href="/tools/age-calculator/">Age Calculator</a>
+        <a class="footer-link" href="/tools/percentage-calculator/">Percentage Calculator</a>
+        <a class="footer-link" href="/tools/discount-calculator/">Discount Calculator</a>
+        <a class="footer-link" href="/tools/tip-calculator/">Tip Calculator</a>
+        <a class="footer-link" href="/tools/split-bill-calculator/">Split Bill</a>
+        <a class="footer-link" href="/tools/compound-interest-calculator/">Compound Interest</a>
+        <a class="footer-link" href="/tools/savings-goal-calculator/">Savings Goal</a>
+        <a class="footer-link" href="/tools/unit-converter/">Unit Converter</a>
+        <a class="footer-link" href="/tools/time-zone-converter/">Time Zones</a>
+        <a class="footer-link" href="/tools/countdown-timer/">Countdown</a>
+        <a class="footer-link" href="/tools/random-picker/">Random Picker</a>
       </nav>
       <p class="text-[11px] text-[var(--muted)] text-center">© <span id="wxYear">2026</span> Wondrix. Made for curious humans.</p>
     </div>
@@ -1946,6 +1968,7 @@ function renderToolsGrid() {
   $$("[data-tool]").forEach(b => b.onclick = () => { const t = TOOLS.find(x => x.id === b.dataset.tool); openModal({ title: t.title, sub: t.desc, iconHTML: tile(t.icon, t.grad, "sm"), render: t.render }); });
 }
 renderToolsGrid();
+try { const _tid = new URLSearchParams(location.search).get("tool"); const _t = _tid && TOOLS.find(x => x.id === _tid); if (_t) openModal({ title: _t.title, sub: _t.desc, iconHTML: tile(_t.icon, _t.grad, "sm"), render: _t.render }); } catch (_) {}
 
 /* ---------------- site menu + info pages (additive) ---------------- */
 try { const _y = $("#wxYear"); if (_y) _y.textContent = String(new Date().getFullYear()); } catch (_) {}

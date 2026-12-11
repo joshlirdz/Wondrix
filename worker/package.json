@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "name": "wondrix-ai-worker",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module"
+}

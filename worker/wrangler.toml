@@ -1,0 +1,25 @@
+name = "wondrix-ai"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Workers AI binding: gives the Worker its own free daily AI allocation.
+# No API key is needed for this provider.
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGINS = "https://wondrix.online,https://www.wondrix.online"
+# Optional Gemini fallback: set GEMINI_MODEL to a current free Flash-Lite
+# model ID from Google AI Studio, and add GEMINI_API_KEY as a secret.
+# GEMINI_MODEL = ""
+
+# Optional, once wondrix.online is on Cloudflare DNS: serve the proxy from
+# your own domain instead of workers.dev. If you enable this, the frontend
+# default (https://api.wondrix.online/api/chat) works unchanged.
+# routes = [{ pattern = "api.wondrix.online", custom_domain = true }]
+
+# Secrets are NEVER written here or committed. Add them with:
+#   npx wrangler secret put GROQ_API_KEY
+#   npx wrangler secret put OPENROUTER_API_KEY
+#   npx wrangler secret put GEMINI_API_KEY   # optional
